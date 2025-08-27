@@ -1,12 +1,28 @@
-# React + Vite
+# Isuzu Palembang Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a **dummy project** landing page created to showcase a React + Tailwind CSS project.  
+It demonstrates a modern, responsive landing page for Isuzu Palembang with interactive features and calls-to-action (CTA).
 
-Currently, two official plugins are available:
+## Features
+- **Hero Section:** Eye-catching introduction with WhatsApp CTA button  
+- **Features Section:** Highlights Isuzu car advantages with images and descriptions  
+- **About Section:** Provides company information  
+- **FAQ Section:** Common questions with collapsible answers  
+- **Footer:** Contact and copyright information  
+- **CTA PDF Button:** Allows users to download a brochure  
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Tech Stack
+- **React** – Frontend library for building UI components  
+- **Tailwind CSS** – Utility-first CSS framework for styling  
+- **Vite** – Fast development environment and build tool  
 
-## Expanding the ESLint configuration
+## Preview
+![Preview](./src/assets/images/preview.png)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## How to Run
+```bash
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
